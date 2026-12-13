@@ -1,0 +1,20 @@
+L1 extrema: 1.000000000000, 1.414213562373; theoretical: 1, 1.414213562373
+L-infinity extrema: 0.707106781187, 1.000000000000; theoretical: 0.707106781187, 1
+Problem 7(a) largest absolute error: 1.492e-10
+Problem 7(c) largest absolute error: 1.067e-10
+Problem 8(c) largest absolute error: 2.173e-11
+h             forward error    central error
+1e-01         3.10000000e-01   1.00000000e-02
+1e-02         3.01000000e-02   1.00000000e-04
+1e-03         3.00100000e-03   9.99999863e-07
+1e-04         3.00009999e-04   9.99944838e-09
+1e-05         3.00001110e-05   9.73687797e-11
+1e-06         2.99979786e-06   8.02664601e-11
+1e-07         3.01511818e-07   8.62669935e-11
+1e-08         3.97204758e-09   7.13018267e-09
+1e-09         2.48221113e-07   8.16876593e-08
+1e-10         2.48221113e-07   2.48221113e-07
+1e-11         2.48221113e-07   2.48221113e-07
+1e-12         2.66701747e-04   1.00168293e-04
+For moderate h, forward error is O(h), central error is O(h^2).
+For very small h, cancellation and floating-point rounding dominate.
